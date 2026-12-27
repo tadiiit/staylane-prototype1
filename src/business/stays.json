@@ -1,0 +1,128 @@
+[
+ {
+  "slug": "lemon-grove-villa",
+  "stayId": null,
+  "name": "Lemon Grove Villa",
+  "location": "Protaras",
+  "category": "Villa",
+  "guests": 6,
+  "bedrooms": 3,
+  "baths": 2,
+  "price": 140,
+  "description": "Private pool villa a short drive from the beach.",
+  "images": [
+   "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80"
+  ],
+  "amenities": [
+   "Wi-Fi",
+   "Air conditioning",
+   "Kitchen",
+   "Parking"
+  ]
+ },
+ {
+  "slug": "cape-view-villa",
+  "stayId": null,
+  "name": "Cape View Villa",
+  "location": "Kapparis",
+  "category": "Villa",
+  "guests": 8,
+  "bedrooms": 4,
+  "baths": 3,
+  "price": 190,
+  "description": "Roomy villa with a pool terrace for long lunches.",
+  "images": [
+   "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+  ],
+  "amenities": [
+   "Wi-Fi",
+   "Air conditioning",
+   "Kitchen",
+   "Parking"
+  ]
+ },
+ {
+  "slug": "harbour-apartment",
+  "stayId": null,
+  "name": "Harbour Apartment",
+  "location": "Ayia Napa",
+  "category": "Apartment",
+  "guests": 4,
+  "bedrooms": 2,
+  "baths": 1,
+  "price": 95,
+  "description": "Bright apartment near shops and the harbour.",
+  "images": [
+   "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80"
+  ],
+  "amenities": [
+   "Wi-Fi",
+   "Air conditioning",
+   "Kitchen",
+   "Parking"
+  ]
+ },
+ {
+  "slug": "sandbar-studio",
+  "stayId": null,
+  "name": "Sandbar Studio",
+  "location": "Protaras",
+  "category": "Studio",
+  "guests": 2,
+  "bedrooms": 0,
+  "baths": 1,
+  "price": 65,
+  "description": "Compact studio for couples, with a balcony.",
+  "images": [
+   "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80"
+  ],
+  "amenities": [
+   "Wi-Fi",
+   "Air conditioning",
+   "Kitchen",
+   "Parking"
+  ]
+ },
+ {
+  "slug": "carob-family-home",
+  "stayId": null,
+  "name": "Carob Family Home",
+  "location": "Pernera",
+  "category": "Holiday home",
+  "guests": 7,
+  "bedrooms": 3,
+  "baths": 2,
+  "price": 125,
+  "description": "Family house with a shaded garden.",
+  "images": [
+   "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80"
+  ],
+  "amenities": [
+   "Wi-Fi",
+   "Air conditioning",
+   "Kitchen",
+   "Parking"
+  ]
+ },
+ {
+  "slug": "jasmine-retreat",
+  "stayId": null,
+  "name": "Jasmine Garden Retreat",
+  "location": "Pernera",
+  "category": "Holiday home",
+  "guests": 4,
+  "bedrooms": 2,
+  "baths": 2,
+  "price": 110,
+  "description": "Quiet ground-floor home opening onto a garden.",
+  "images": [
+   "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+  ],
+  "amenities": [
+   "Wi-Fi",
+   "Air conditioning",
+   "Kitchen",
+   "Parking"
+  ]
+ }
+]

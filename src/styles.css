@@ -1,0 +1,26 @@
+*{box-sizing:border-box}body{margin:0;font-family:Manrope,sans-serif;color:#10151c;line-height:1.6}a{color:inherit}h1{font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.15;margin:.3em 0}h2{margin-top:2em}
+.nav{position:sticky;top:12px;z-index:5;max-width:1200px;margin:12px auto;display:flex;justify-content:space-between;align-items:center;gap:20px;background:#fffffff2;border:1px solid #000;border-radius:99px;padding:12px 28px}
+nav{display:flex;gap:20px}nav a{text-decoration:none}nav .active{color:#075cff}.logo{font-weight:800;font-size:1.2rem;text-decoration:none}.burger{display:none}
+.hero{text-align:center;padding:100px 20px 80px;margin-top:-90px;padding-top:170px;background:linear-gradient(#fff,#dfe9ff)}
+.search{display:flex;gap:20px;max-width:800px;margin:30px auto;background:#fff;padding:14px;border-radius:24px;text-align:left}.search label{flex:1}
+input,select,textarea{font:inherit;width:100%;padding:10px;border:1px solid #d8dee8;border-radius:8px}
+.btn,.helpbtn{font:600 1rem Manrope,sans-serif;background:#075cff;color:#fff;border:0;border-radius:99px;padding:12px 24px;text-decoration:none;cursor:pointer}
+.wrap{max-width:1200px;margin:auto;padding:30px 20px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:28px}
+.card{margin:0;border:1px solid #e6e9ef;border-radius:18px;overflow:hidden;box-shadow:0 6px 20px #0000000a}.pad{padding:20px}
+.photo{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.ph{display:grid;place-items:center;background:#cfe6ee;color:#245466;text-align:center}
+.wrap>.photo{aspect-ratio:3/1}.chips,.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center}.left{justify-content:flex-start}.chips span{border:1px solid #e3e6ec;border-radius:8px;padding:3px 9px;font-size:.85rem}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px;height:480px}.gallery button{border:0;padding:0;min-height:0;overflow:hidden}.gallery button:first-child{grid-row:span 2}.gallery .photo{height:100%;aspect-ratio:auto}
+.light{position:fixed;inset:0;z-index:20;background:#000d;border:0}.light img{max-width:100%;max-height:100%}
+.facts{background:#ebedef;padding:20px;text-align:center}.facts span{margin-left:30px}.detail{display:grid;grid-template-columns:2fr 1fr;gap:40px;align-items:start}
+.panel{box-shadow:0 8px 30px #0002;background:#fff}.panelhead{background:#000;color:#fff;padding:22px;display:flex;justify-content:space-between}.form{display:grid;gap:10px}.qty{width:70px}.err{color:#b00020}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:28px}details{border-bottom:1px solid #ddd;padding:14px 0}summary{cursor:pointer;font-weight:600}
+footer{background:#eaf0ff;padding:40px max(20px,calc(50% - 580px)) 100px}
+.helpbtn{position:fixed;left:20px;bottom:20px;background:#000;z-index:11}.help{position:fixed;left:20px;bottom:80px;width:min(360px,calc(100% - 40px));max-height:70vh;overflow:auto;background:#f3fff9;border-radius:22px;padding:20px;box-shadow:0 10px 40px #0003;z-index:11}.q{display:block;width:100%;text-align:left;margin:4px 0;padding:8px;border:1px solid #ddd;background:#fff;border-radius:8px}
+@media(max-width:900px){.nav{margin:12px;flex-wrap:wrap;border-radius:24px}.burger{display:block}nav{display:none;width:100%;flex-direction:column}nav.open{display:flex}.detail{grid-template-columns:1fr}.search{flex-direction:column}.gallery{grid-template-columns:1fr 1fr;height:420px}.gallery button:first-child{grid-column:span 2;grid-row:auto}.gallery button:nth-child(n+4){display:none}}
+
+mark{background:linear-gradient(transparent 65%,#5ef2c4 65%);color:inherit}
+.helpbtn{width:58px;height:58px;border-radius:50%;padding:0;font-size:1.5rem}
+.help{display:flex;flex-direction:column;width:min(340px,calc(100% - 40px));height:min(560px,75vh);padding:0;overflow:hidden;background:linear-gradient(160deg,#efffd9,#e3fbf6 40%,#fff)}
+.helptop{display:flex;justify-content:space-between;padding:18px}.helpbody{flex:1;overflow:auto;padding:0 16px}.help .q{padding:16px;border-radius:14px;font-weight:600}
+.help .tabs{display:flex;background:#fff;border-top:1px solid #eee}.help .tabs button{flex:1;border:0;background:none;padding:14px}.help .tabs [aria-pressed=true]{font-weight:800}
+.detail .tabs a{display:inline-block;padding:10px 18px;border-bottom:2px solid #075cff}.cal{display:grid;grid-template-columns:repeat(7,1fr);text-align:center}.cal .off{color:#999;text-decoration:line-through}

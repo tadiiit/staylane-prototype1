@@ -1,0 +1,44 @@
+{
+ "name": "Stays",
+ "currency": "EUR",
+ "email": "hello@example.com",
+ "phone": "+000 0000 0000",
+ "address": "Protaras, Cyprus (sample address)",
+ "hours": "Daily 9:00\u201319:00 (sample)",
+ "social": [],
+ "nav": [
+  [
+   "Stays",
+   "/stays"
+  ],
+  [
+   "Services",
+   "/services"
+  ],
+  [
+   "Add-ons",
+   "/addons"
+  ],
+  [
+   "Travel guides",
+   "/travel-guides"
+  ],
+  [
+   "Blog",
+   "/blog"
+  ],
+  [
+   "About",
+   "/about"
+  ],
+  [
+   "Help",
+   "/faq"
+  ],
+  [
+   "Contact",
+   "/contact"
+  ]
+ ],
+ "stayImages": {}
+}

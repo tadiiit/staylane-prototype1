@@ -1,0 +1,284 @@
+{
+ "home": {
+  "title": "Holidays by the sea, booked directly",
+  "intro": "Villas and apartments on Cyprus’s east coast. Choose your dates and talk to the people who look after the home.",
+  "why": [
+   [
+    "Direct contact",
+    "Ask the host anything before you book."
+   ],
+   [
+    "Clear quotes",
+    "See accommodation and extras listed separately."
+   ],
+   [
+    "Local help",
+    "Advice on beaches, food and getting around."
+   ]
+  ],
+  "reviews": [
+   [
+    "The villa was spotless and easy to find.",
+    "Sample guest"
+   ],
+   [
+    "Great pool and a very helpful host.",
+    "Sample guest"
+   ],
+   [
+    "Quiet street, short walk to dinner.",
+    "Sample guest"
+   ]
+  ]
+ },
+ "about": [
+  [
+   "Helping accommodation businesses build their digital presence",
+   "We help accommodation businesses create professional digital experiences that make discovering and booking a stay easier. A website should reflect your identity, showcase your properties and let guests enquire with confidence."
+  ],
+  [
+   "What we do",
+   "Custom business websites, property pages, categories, date and guest selection, availability and enquiries, quotes, services and add-ons, contact forms, destination guides and mobile-friendly design."
+  ],
+  [
+   "Websites designed around every business",
+   "A beachfront villa operator differs from a boutique hotel or serviced apartment provider. We design around your categories, photographs, location, brand, customers and booking needs."
+  ],
+  [
+   "Making booking easier",
+   "Guests can explore stays, view details and photos, choose dates and guests, review supported quotes and send enquiries."
+  ],
+  [
+   "Our approach",
+   "Understand your business. Design its identity. Develop pages and booking interfaces. Connect supported functionality. Launch on your domain with real content."
+  ],
+  [
+   "Our vision",
+   "To make professional websites and direct booking experiences more accessible to independent hospitality and rental businesses."
+  ]
+ ],
+ "rules": [
+  "Check-in from 15:00 (sample)",
+  "Check-out by 11:00 (sample)",
+  "No parties",
+  "No smoking indoors"
+ ],
+ "services": [
+  [
+   "Airport transfers",
+   "Pick-up and drop-off arranged on request."
+  ],
+  [
+   "Housekeeping",
+   "Extra cleaning during your stay."
+  ],
+  [
+   "Laundry",
+   "Washing and folding service."
+  ],
+  [
+   "Guided tours",
+   "Local trips arranged around your dates."
+  ]
+ ],
+ "addons": [
+  {
+   "addonId": null,
+   "name": "Breakfast basket",
+   "description": "Local bread, fruit and dairy.",
+   "price": 15
+  },
+  {
+   "addonId": null,
+   "name": "Extra bed",
+   "description": "For one more sleeper.",
+   "price": 12
+  },
+  {
+   "addonId": null,
+   "name": "Late check-out",
+   "description": "Subject to availability.",
+   "price": 30
+  }
+ ],
+ "guides": [
+  {
+   "slug": "ayia-napa",
+   "name": "Ayia Napa",
+   "intro": "Sandy beaches, clear water, a harbour and a lively holiday atmosphere.",
+   "sections": {
+    "Places to explore": "Nissi Beach, the harbour, the monastery, Makronissos Beach, restaurants and cafés.",
+    "Ideal for": "Beach holidays, couples and groups."
+   }
+  },
+  {
+   "slug": "protaras",
+   "name": "Protaras",
+   "intro": "Beautiful coastline, relaxed atmosphere and inviting beaches.",
+   "sections": {
+    "Places to explore": "Fig Tree Bay, Konnos Bay, Sunrise Beach, the promenade and nearby Cape Greco.",
+    "Ideal for": "Families, couples and relaxing seaside holidays."
+   }
+  },
+  {
+   "slug": "cape-greco",
+   "name": "Cape Greco",
+   "intro": "Some of the island’s most impressive coastal scenery.",
+   "sections": {
+    "Places to explore": "Viewpoints, walking trails, sea caves and clear water.",
+    "Ideal for": "Nature lovers and photography."
+   }
+  },
+  {
+   "slug": "paphos",
+   "name": "Paphos",
+   "intro": "Coastal scenery with history and culture.",
+   "sections": {
+    "Places to explore": "The harbour, Archaeological Park, Tombs of the Kings and Coral Bay.",
+    "Ideal for": "History, sightseeing and couples."
+   }
+  },
+  {
+   "slug": "limassol",
+   "name": "Limassol",
+   "intro": "City life, seaside, restaurants and culture.",
+   "sections": {
+    "Places to explore": "The marina, Old Town, castle, seafront and markets.",
+    "Ideal for": "City breaks, dining and longer stays."
+   }
+  },
+  {
+   "slug": "larnaca",
+   "name": "Larnaca",
+   "intro": "A coastal city with convenient international connections.",
+   "sections": {
+    "Places to explore": "Finikoudes Beach, Salt Lake, Saint Lazarus Church and Mackenzie Beach.",
+    "Ideal for": "City breaks and easy travel."
+   }
+  },
+  {
+   "slug": "troodos-mountains",
+   "name": "Troodos Mountains",
+   "intro": "A different side of Cyprus.",
+   "sections": {
+    "Places to explore": "Mountain villages, countryside, walking routes, local food and historic churches.",
+    "Ideal for": "Nature, culture and hiking."
+   }
+  }
+ ],
+ "faq": [
+  [
+   "How can I book a stay?",
+   "Pick a stay, choose dates and send an enquiry. A booking is only confirmed once we confirm it."
+  ],
+  [
+   "How do I check availability?",
+   "Send us your dates."
+  ],
+  [
+   "What are the check-in and check-out times?",
+   "Sample times: 15:00 and 11:00."
+  ],
+  [
+   "Can I change my booking?",
+   "Contact us; terms depend on your reservation."
+  ],
+  [
+   "Are extra services available?",
+   "See Services and Add-ons."
+  ],
+  [
+   "Can I get an airport transfer?",
+   "Ask us when you enquire."
+  ],
+  [
+   "What is the cancellation policy?",
+   "To be supplied by the business."
+  ],
+  [
+   "How can I contact you?",
+   "Use the contact page or Need help."
+  ]
+ ],
+ "blog": [
+  {
+   "slug": "packing-for-cyprus",
+   "title": "What to pack for a Cyprus beach week",
+   "category": "Planning",
+   "date": "December 1, 2026",
+   "intro": "The right essentials make a week by the Mediterranean much more comfortable.",
+   "body": [
+    [
+     "Comfortable beachwear",
+     "Swimsuits or swimming shorts, light beach clothing and a spare swimsuit."
+    ],
+    [
+     "Sun protection",
+     "Suitable SPF sunscreen, UV sunglasses, a hat, after-sun lotion and light cover-up clothing. Reapply regularly."
+    ],
+    [
+     "Beach essentials",
+     "Towel, beach bag, sandals, reusable bottle, waterproof phone pouch and a book."
+    ],
+    [
+     "Comfortable shoes",
+     "Bring walking shoes for promenades, villages and archaeological sites."
+    ],
+    [
+     "Clothing for evenings",
+     "Outfits for seaside dining and a light layer, depending on season."
+    ],
+    [
+     "Travel documents",
+     "Passport, flight and transfer details, accommodation confirmation, insurance, driving licence, cards, cash and medication."
+    ],
+    [
+     "Explore the coast",
+     "Ayia Napa, Protaras, Fig Tree Bay, Nissi Beach, Cape Greco, Limassol and Paphos."
+    ],
+    [
+     "Check your accommodation",
+     "Ask about pool, kitchen, washing machine, towels, parking, air conditioning and Wi-Fi. Travel information is general guidance; check local requirements."
+    ]
+   ]
+  },
+  {
+   "slug": "east-coast-day",
+   "title": "A day on the east coast of Cyprus",
+   "category": "Guides",
+   "date": "November 10, 2026",
+   "intro": "Beaches, clear water and relaxed seaside towns in one day.",
+   "body": [
+    [
+     "Morning: Nissi Beach",
+     "Swim, walk the sandy shore and relax. Arrive early for a quieter time.",
+     "Nissi Beach"
+    ],
+    [
+     "Late morning: Ayia Napa",
+     "Visit the harbour, try local food and browse cafés and shops.",
+     "Ayia Napa harbour"
+    ],
+    [
+     "Afternoon: Cape Greco",
+     "Coastal walks, photography and sea views. Stay on designated routes and take care near cliffs and caves.",
+     "Cape Greco"
+    ],
+    [
+     "Late afternoon: Fig Tree Bay",
+     "Swim or relax as the afternoon ends.",
+     "Fig Tree Bay"
+    ],
+    [
+     "Evening: Protaras",
+     "A seaside dinner and a promenade walk at sunset.",
+     "Protaras"
+    ],
+    [
+     "Tips",
+     "Carry water, use sun protection, wear comfortable shoes, and check transport, parking and seasonal opening."
+    ]
+   ]
+  }
+ ]
+}
